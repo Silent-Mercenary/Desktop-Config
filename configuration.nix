@@ -5,7 +5,6 @@
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ./boot.nix
-    ./mount.nix
     ./fish.nix
     ./game.nix
     ./hyprland.nix
@@ -14,8 +13,6 @@
     ./pkgs.nix
     ./services.nix
     ./virtualization.nix
-    ./jellyfin.nix
-    ./searXNG.nix
   ];
 
   hardware.bluetooth = {

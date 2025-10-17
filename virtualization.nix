@@ -8,18 +8,9 @@
     daemon.settings = {
       userland-proxy = false;
       experimental = true;
-
-      # NVIDIA runtime injection
-      runtimes.nvidia = {
-        path = "${pkgs.nvidia-container-toolkit}/bin/nvidia-container-runtime";
-      };
-
       default-runtime = "runc"; # keep runc as default
     };
   };
-
-  # Enable NVIDIA Container Toolkit (for Docker & Podman)
-  hardware.nvidia-container-toolkit.enable = true;
 
   # Enable Podman (optionally with Docker CLI compatibility)
   virtualisation.podman = {
@@ -39,8 +30,6 @@
     };
   };
 
-
- 
   systemd.services.libvirt-default-network = {
     description = "Activate libvirt default NAT network";
       after = [ "libvirtd.service" ];
@@ -53,8 +42,5 @@
         User = "root";
     };
   };
-   
   networking.firewall.trustedInterfaces = [ "virbr0" ];
-
-
 }

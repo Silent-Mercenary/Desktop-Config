@@ -30,7 +30,7 @@
     xwayland.enable = true;
     withUWSM = true;
   };
-  
+
     programs.hyprlock.enable = true;
 
     environment.sessionVariables = {
@@ -39,7 +39,6 @@
     XCURSOR_SIZE = "24";
   };
 
-  
   xdg.portal = {
      enable = true;
   # Only include extra GTK portal for file pickers:

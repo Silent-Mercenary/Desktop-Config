@@ -11,18 +11,16 @@
       };
     initrd.systemd.enable = true;
 
-  	kernelPackages = pkgs.linuxPackages_latest;
-    
+  	kernelPackages = pkgs.linuxPackages_stable;
     plymouth = {
       enable = true;
       theme = "nixos-bgrt";
       themePackages = with pkgs; [
-        nixos-bgrt-plymouth
+        nixos-bgrt-plymout
       ];
     };
 
-   
-    
+
     # Shuts up fucking systemd-initrd
     consoleLogLevel = 3;
     initrd.verbose = false;
